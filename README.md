@@ -2,8 +2,6 @@
 
 I build **tools for video production and making**: native macOS apps and browser-based tools that make everyday editing and crafting work faster.
 
-🌐 [digital-k.mods.jp](https://digital-k.mods.jp)
-
 ---
 
 ### Featured projects
